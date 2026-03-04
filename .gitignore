@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+
+## .gitignore
+
+```gitignore
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Qdrant local storage
+storage/
+qdrant_storage/
+*.sqlite
+*.db
+*.wal
+*.lock
+
+# Inngest
+.inngest/
+
+# PDF test files
+*.pdf
+
+# uv python version
+.python-version
